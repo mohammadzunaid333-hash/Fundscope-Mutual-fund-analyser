@@ -1,0 +1,6 @@
+{
+  "name": "FundScope",
+  "description": "Mutual Fund Analytics & Intelligence Platform for Indian mutual funds with live MFAPI.in NAV tracking, quantitative risk metrics, Markowitz optimization, Monte Carlo simulation, and PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
